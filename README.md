@@ -1,8 +1,14 @@
 # Sorting Visualizer
 
-<!-- Dummy commit to create a pull request -->
-
 A beautiful and interactive sorting algorithm visualizer built with React. Watch how different sorting algorithms work in real-time with smooth animations and intuitive controls.
+
+![Sorting Visualizer Demo](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+## 🚀 Live Demo
+
+[View Live Demo](https://harsha41-dev.github.io/algo-sorting-visualizer/) *(Add your deployed URL here)*
 
 ## Features
 
@@ -30,7 +36,7 @@ A beautiful and interactive sorting algorithm visualizer built with React. Watch
   - Responsive design for all screen sizes
   - Algorithm information display with time/space complexity
 
-## Getting Started
+## 🛠️ Getting Started
 
 ### Prerequisites
 
@@ -41,8 +47,8 @@ A beautiful and interactive sorting algorithm visualizer built with React. Watch
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd sorting-visualizer
+git clone https://github.com/Harsha41-dev/algo-sorting-visualizer.git
+cd algo-sorting-visualizer
 ```
 
 2. Install dependencies:
@@ -120,7 +126,7 @@ src/
 └── index.js                   # Application entry point
 ```
 
-## Contributing
+## 🤝 Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -128,12 +134,18 @@ src/
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## License
+## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## Acknowledgments
+## 🙏 Acknowledgments
 
 - Inspired by various sorting algorithm visualizations
 - Built as an educational tool to help understand sorting algorithms
 - Thanks to the React community for excellent documentation and resources
+
+## 📧 Contact
+
+Harsha41-dev - [GitHub Profile](https://github.com/Harsha41-dev)
+
+Project Link: [https://github.com/Harsha41-dev/algo-sorting-visualizer](https://github.com/Harsha41-dev/algo-sorting-visualizer)
